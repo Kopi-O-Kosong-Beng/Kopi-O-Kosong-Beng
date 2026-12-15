@@ -366,14 +366,15 @@
     24,
     14,
     3,
+    0,
     0
   ],
   "days_active": 121,
-  "days_total": 366,
-  "generated_on": "2026-12-14",
+  "days_total": 367,
+  "generated_on": "2026-12-15",
   "login": "Kopi-O-Kosong-Beng",
   "longest_run": 23,
   "total_contributions": 2067,
-  "window_end": "2026-12-14",
+  "window_end": "2026-12-15",
   "window_start": "2025-12-14"
 }
